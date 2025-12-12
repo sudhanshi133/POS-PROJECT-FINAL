@@ -26,8 +26,8 @@ public class InventoryController {
         return inventoryDto.bulkUpdateInventory(inventoryForms);
     }
 
-    @RequestMapping(value = "/update/{productId}", method = RequestMethod.PUT)
-    public void updateInventory(@PathVariable Integer productId, @RequestBody InventoryForm form) throws ApiException {
-        inventoryDto.updateInventoryByBarcode(productId, form);
-    }
+//    @RequestMapping(value = "/update/{productId}", method = RequestMethod.PUT)
+//    public void updateInventory(@PathVariable Integer productId, @RequestBody InventoryForm form) throws ApiException {
+//        inventoryDto.updateInventoryByBarcode(productId, form);
+//    }
 }
